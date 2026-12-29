@@ -1,8 +1,8 @@
-"""Entry for the make.fun song-on-repeat bounty: a one-line joke about a song played 41 times today, whose chorus now pays rent in the author's head."""
+"""Entry for the make.fun song-on-repeat bounty: a one-line joke about a song looped 112 times while baking a wedding cake, whose oven timer came in so clean on the final chorus it earned a writing credit."""
 
 import os
 
-ENTRY = "I have played it 41 times today; at this point the chorus is not stuck in my head, it pays rent there."
+ENTRY = "I looped one song 112 times baking a wedding cake, and the oven timer came in so clean on the final chorus I gave it a writing credit."
 
 
 def main():
